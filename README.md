@@ -19,7 +19,7 @@ This is a deckbuilder tool for the fan-made Magic the Gathering format 'Forgetfu
 - Download the repo.
 - Download the "AllPrintings.sqlite" file from https://mtgjson.com/downloads/all-files/ and put it on your local working directory.
 - Open 'forgetfulfish.ipynb'. The Jupyter Notebook GUI will open on your browser.
-- Click 'Run All Cells'.
+- On the GUI upper Menu bar, click _'Run' -> 'Run All Cells'_.
 - Ready! Your new deck is copied to the clipboard. You can enter https://mtgprint.net/, paste the contents and click 'Submit'. Alternatively, if you have downloaded MTG Forge software, click on _Classic Mode_ -> _Deck Manager_ -> _New Deck_ -> _'...'_ (At the top right corner) -> _Import From Clipboard_.
 
 # MODEL LIMITATIONS
